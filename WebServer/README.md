@@ -47,10 +47,10 @@ Desde la raíz del proyecto:
 
 cd WebServer
 # Linux/Mac
-./mvnw compile
+./mvnw clean compile
 
 # Windows
-mvnw.cmd compile
+mvnw.cmd clean compile
 ```
 
 ## Ejecución
